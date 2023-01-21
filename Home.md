@@ -1,6 +1,5 @@
 Deliverables:
 
-
 Links:
 - [github GH page](https://cli.github.com/manual/)
 - [Getting started with](https://build5nines.com/getting-started-with-github-cli/)
