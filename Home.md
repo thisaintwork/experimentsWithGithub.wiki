@@ -1,5 +1,7 @@
 Deliverables:
 
+[Interact with a github repo and github project (new)](https://github.com/thisaintwork/experimentsWithGithub/wiki/Interact-with-a-github-repo-and-github-project-(new))
+
 Links:
 - [github GH page](https://cli.github.com/manual/)
 - [Getting started with](https://build5nines.com/getting-started-with-github-cli/)
